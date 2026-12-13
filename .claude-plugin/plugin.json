@@ -1,0 +1,9 @@
+{
+  "name": "ui-review",
+  "version": "0.1.0",
+  "description": "Reviews app UI against iOS, Android, Windows and web guidelines, with a report a pull request can track.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/ui-review-skill",
+  "repository": "https://github.com/NHTanvir/ui-review-skill",
+  "license": "MIT"
+}
