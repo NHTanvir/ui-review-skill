@@ -1,0 +1,13 @@
+# Copy this file to the top folder of your project. Every setting is optional.
+platforms = ["web"]          # use these instead of detecting them
+ignore = ["legacy/*"]        # paths to leave out; * also matches folders
+tokens = ["tokens.json"]     # Design Tokens JSON, or a CSS file with custom properties
+
+[[pairs]]
+text = "color.text.muted"
+background = "color.surface"
+
+[[pairs]]
+text = "color.heading"
+background = "color.surface"
+large = true                 # 24 px or more, or bold from about 18.5 px: needs 3:1
