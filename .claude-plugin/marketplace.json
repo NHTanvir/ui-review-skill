@@ -1,0 +1,7 @@
+{
+  "name": "ui-review-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "ui-review", "source": "./", "description": "Reviews app UI against iOS, Android, Windows and web guidelines, with a report a pull request can track.", "version": "0.1.0" }
+  ]
+}
