@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ui-review-skill"
+version = "0.1.0"
+description = "ui-review-skill is a Python agent skill and CLI that reviews app UI against iOS, Android, Windows and web guidelines."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "NHTanvir" }]
+keywords = ["agent-skills", "claude-code", "ai-agents", "ui-ux", "design-review", "accessibility", "wcag", "apple-hig", "material-design", "fluent-design", "flutter", "react-native", "codex", "skill-md", "python"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.7"]
+
+[project.scripts]
+ui-review-skill = "ui_review_skill.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/NHTanvir/ui-review-skill"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ui_review_skill"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]
+ignore = ["E501"]
