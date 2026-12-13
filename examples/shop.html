@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Shop</title>
+<style>
+:root { --text: #222; --muted: #999; --paper: #fff; }
+body { color: var(--text); background: var(--paper); }
+.hint { color: var(--muted); background: var(--paper); }
+button.close { width: 20px; height: 20px; }
+button:focus { outline: none; }
+.spinner { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(1turn); } }
+</style>
+</head>
+<body>
+<button class="close" aria-label="Close">x</button>
+<p class="hint">Free delivery from 30.</p>
+</body>
+</html>
